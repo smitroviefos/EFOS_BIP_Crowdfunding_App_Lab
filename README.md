@@ -186,7 +186,7 @@ All slides are in PDF. Each day has its own folder in this repository.
 | [Docker Desktop](https://www.docker.com/products/docker-desktop/) | Runs SQL Server in a container on a Mac | – | ✅ |
 | [Git](https://git-scm.com/downloads) | Version control | ✅ | ✅ |
 | [GitHub Desktop](https://desktop.github.com/) | Optional graphical Git client | ✅ | ✅ |
-| [The GitHub Copilot app](https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app) | Optional graphical Git client | ✅ | ✅ |
+| [The GitHub Copilot app](https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app) | The GitHub Copilot app | ✅ | ✅ |
 
 **AI assistants:** GitHub Copilot (free with the Student Developer Pack, or Copilot Free), plus the free versions of [Claude](https://claude.ai), [ChatGPT](https://chatgpt.com) and [Gemini](https://gemini.google.com).
 
