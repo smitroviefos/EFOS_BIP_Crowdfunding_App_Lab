@@ -189,6 +189,7 @@ All slides are in PDF. Each day has its own folder in this repository.
 | [Git](https://git-scm.com/downloads) | Version control | ✅ | ✅ |
 | [GitHub Desktop](https://desktop.github.com/) | Optional graphical Git client | ✅ | ✅ |
 | [The GitHub Copilot app - AI coding agent](https://github.com/features/copilot) | The GitHub Copilot app - AI coding agent | ✅ | ✅ |
+| [Template board (GitHub Projects)](https://github.com/users/smitroviefos/projects/3) | Kanban board for your team – open it and choose ⋯ › Make a copy | ✅ | ✅ |
 
 **AI assistants:** GitHub Copilot (free with the Student Developer Pack, or Copilot Free), plus the free versions of [Claude](https://claude.ai), [ChatGPT](https://chatgpt.com) and [Gemini](https://gemini.google.com).
 
