@@ -172,6 +172,7 @@ All slides are in PDF. Each day has its own folder in this repository.
 - [ ] Send your GitHub username to [sasa.mitrovic@efos.hr](mailto:sasa.mitrovic@efos.hr)
 - [ ] Finish your group’s market-analysis notes: 3 features to copy, 1 to avoid
 - [ ] Think of a project you would post – and a skill you could offer
+- [ ] WhatsApp group - [Link](https://chat.whatsapp.com/BfTzcN6qG6RIa6RsCz6MWP?mode=gi_t) | [QR code](WhatsAppGroup.png)
 
 > 💻 **No installation is needed.** In Osijek you will work on EFOS lab computers with everything installed. The setup guides below are **optional**, for students who want to practise at home.
 
