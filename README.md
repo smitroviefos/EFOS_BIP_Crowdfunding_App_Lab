@@ -147,6 +147,7 @@ All slides are in PDF. Each day has its own folder in this repository.
 | Virtual · Fri 20 Nov | Virtual kick-off: team building and global market analysis | Saša Mitrović, PhD | [📄 PDF](0_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Virtual%20Session.pdf) |
 | Day 1 · Mon 7 Dec | Lecture 1: Agile in Practice | Saša Mitrović, PhD | [📄 PDF](Day_1/01_1_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Lecture%201%20Agile%20in%20Practice.pdf) |
 | Day 1 · Mon 7 Dec | Tutorial: GitHub Projects Board | Saša Mitrović, PhD | [📄 PDF](Day_1/01_1_2_BIP%20Crowdfunding%20Lab%20–%20Tutorial%20GitHub%20Projects%20Board.pdf) |
+| Day 1 · Mon 7 Dec | Tutorial: User stories | Saša Mitrović, PhD | [📄 PDF](Day_1/01_1_3_BIP%20Crowdfunding%20Lab%20–%20Lecture%201%20Exercise%20Model%20Solution.pdf) |
 | Day 1 · Mon 7 Dec | Lecture 2: Building Business Apps with AI Assistants | Saša Mitrović, PhD | [📄 PDF](Day_1/01_2_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Lecture%202%20Building%20Business%20Apps%20with%20AI%20Assistants.pdf) |
 | Day 1 · Mon 7 Dec | Tutorial: The GitHub Copilot app - AI coding agent | Saša Mitrović, PhD | [📄 PDF](Day_1/01_2_2_BIP%20Crowdfunding%20Lab%20–%20Tutorial%20GitHub%20Copilot%20App.pdf) |
 | Day 2 · Tue 8 Dec | Tutorial: GitHub Desktop – Git without the command line | Saša Mitrović, PhD | [📄 PDF](BIP%20Crowdfunding%20Lab%20%E2%80%93%20Tutorial%20GitHub%20Desktop.pdf) |
