@@ -152,6 +152,7 @@ All slides are in PDF. Each day has its own folder in this repository.
 | Day 1 · Mon 7 Dec | Tutorial: The GitHub Copilot app - AI coding agent | Saša Mitrović, PhD | [📄 PDF](Day_1/01_2_2_BIP%20Crowdfunding%20Lab%20–%20Tutorial%20GitHub%20Copilot%20App.pdf) |
 | Day 2 · Tue 8 Dec | Tutorial: GitHub Desktop – Git without the command line | Saša Mitrović, PhD | [📄 PDF](BIP%20Crowdfunding%20Lab%20%E2%80%93%20Tutorial%20GitHub%20Desktop.pdf) |
 | Day 2 · Tue 8 Dec | Tutorial: Publish a Visual Studio Project to GitHub | Saša Mitrović, PhD | [📄 PDF](BIP%20Crowdfunding%20Lab%20–%20Tutorial%20Publish%20a%20Visual%20Studio%20Project%20to%20GitHub.pdf) |
+| Day 2 · Tue 8 Dec | Tutorial: From prompt to main | Saša Mitrović, PhD | [📄 PDF](BIP%20Crowdfunding%20Lab%20–%20Tutorial%20From%20Prompt%20to%20Main%20(Create%20PR%20and%20Merge).pdf) |
 | Day 2 · Tue 8 Dec | Tutorial: Publish an ASP.NET Core app and database to Azure | Saša Mitrović, PhD | [📄 PDF](BIP%20Crowdfunding%20Lab%20–%20Tutorial%20Publish%20an%20ASP.NET%20Core%20App%20and%20Database%20to%20Azure.pdf) |
 | Day 2 · Tue 8 Dec | Workshop: Git | Tomislav Jakopec, PhD | [📄 PDF](Day_2/02_S1_BIP%20Crowdfunding%20Lab%20–%20Git.pdf) |
 | Day 2 · Tue 8 Dec | Workshop: Coding Sprint 1 | Tomislav Jakopec, PhD | [📄 PDF](Day_2/02_S1_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Workshop%20Coding%20Sprint%201.pdf) |
