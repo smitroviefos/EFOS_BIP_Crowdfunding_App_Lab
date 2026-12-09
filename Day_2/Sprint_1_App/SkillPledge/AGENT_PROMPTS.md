@@ -9,23 +9,45 @@ Prompts for the **GitHub Copilot app (AI coding agent)** in **Coding Sprint 1** 
 > 2. **+ New session**, mode **Interactive**, paste **one** prompt, press Enter. **One session = one user story** – the agent works on its own branch.
 > 3. Better still: start the session **from the issue** on your board, then paste the prompt. The agent then knows the issue number for `Fixes #…`.
 > 4. The agent shows a plan first and waits for your OK. Read it. Say *"OK, go on"* or tell it what to change.
-> 5. When it is done: read the diff, **build and run in Visual Studio**, check every acceptance criterion in the browser, then **Create PR** → a teammate reviews → merge.
-> 6. Keep tasks small – agent work uses your monthly Copilot credits. Shared lab computer: sign out of the app at the end of the day.
+> 5. When it is done: read the diff, **build and run in Visual Studio**, check every acceptance criterion in the browser, then **Create PR** → a teammate reviews → the team lead clicks **Merge**.
+> 6. **After every merge, everyone pulls the default branch** (GitHub Desktop: *Current branch: master* → **Fetch origin / Pull origin**; Visual Studio: *Git → Pull*). Only then start the next prompt that depends on it.
+> 7. Keep tasks small – agent work uses your monthly Copilot credits. Shared lab computer: sign out of the app at the end of the day.
 >
 > These prompts **build** the app. To **understand** code, use `PROMPTS_READY.md` and `PROMPTS.md`.
+
+> ⚠️ **Push is not the same as "in the repository".** The agent always works on its **own branch** (for example `kevin-hummel-…-implement-us1`). Its commits reach the default branch **only when the pull request is merged**. On GitHub → *Branches*: a branch with **Ahead > 0 and no pull request** is work the team cannot see – open a PR for it or delete it on purpose. The team lead checks this page at every sync point.
+> 
+> **main or master?** These prompts say `main`. If your repository's default branch is called `master` (the Visual Studio template creates `master`), read every `main` as `master` – it is the same thing.
 
 | # | Prompt | Who (suggestion) | Files it changes |
 |---|---|---|---|
 | 0 | Team rules for the agent | Product owner – **first, before all others** | `.github/copilot-instructions.md` |
 | 1 | Check the setup | Developer 1 | `README.md` (run section) |
-| 2 | US1 Register and log in | Developer 2 | `_LoginPartial.cshtml`, `Program.cs` (only if needed) |
+| 2 | US1 Register and log in | Developer 2 | `Data/DbSeeder.cs` (demo passwords), `_LoginPartial.cshtml`, `Program.cs` (only if needed) |
 | 3 | US3 Browse open projects | Developer 3 | `Views/Projects/*`, `ProjectsController.cs` |
 | 4 | Team README | Business & pitch | `README.md` (idea and team) |
-| B | Plan B: start from an empty project | Only if you have no starter project | many |
+| B | Plan B: start from an empty project | **One** developer only, if you have no starter project | many |
+
+### Start-of-sprint order – these steps depend on each other
+
+1. **Team lead** creates the repository and adds everyone as collaborators.
+2. **Everyone accepts the invitation** (e-mail or github.com/notifications) – *then* clones. Without an accepted invitation, push fails with *Permission denied / 403*.
+3. **Product owner:** prompt 0 → Create PR → teammate reviews → merge.
+4. **One developer:** prompt 1 – or Plan B if you started from an empty project → Create PR → merge. Plan B changes half of the project, so nobody else changes code meanwhile (README, wireframes and the board are fine).
+5. **Everyone pulls the default branch.** Now prompts 2, 3 and 4 can run in parallel – each in its own session and pull request.
+
+| Push fails with … | Why | Fix |
+|---|---|---|
+| *Permission denied*, *403*, *Repository not found* | Invitation not accepted, or another GitHub account is signed in on the lab computer | Accept the invitation. Check the account: GitHub Desktop → *File → Options → Accounts*; Visual Studio → account at the top right; Windows *Credential Manager* → remove the old github entry |
+| *rejected – fetch first / non-fast-forward* | Someone pushed to the default branch before you | Pull first, then push – better: work on a branch and open a PR |
+| *protected branch* | The default branch only accepts pull requests | Push your branch and open a PR – that is the right way anyway |
+| The app says done, GitHub shows nothing | The session did not commit/push, or no PR was created | In the session check that the changes are committed, then **Create PR** |
 
 ---
 
 ## 0. Team rules for the agent (do this first)
+
+**Done only when the pull request is merged** and everyone has pulled – before that, the other agents do not see the rules.
 
 Copilot reads `.github/copilot-instructions.md` in every session. Write the rules once – then every prompt is shorter and every agent follows the same style.
 
@@ -60,11 +82,16 @@ Built in an Erasmus+ BIP by an international student team.
 - Never write passwords or real connection strings into any file. Mac connection strings go into
   .NET user secrets.
 - All texts in the app and in the code are in English.
+- Our default branch may be called master instead of main – treat main and master as the same branch.
+- Work on your own branch, never commit directly to main/master. Finish by committing the changes
+  and remind me to click Create PR: the work reaches main/master only when the pull request is merged.
 - After the changes: run dotnet build and fix all errors, then tell me how to test every
   acceptance criterion in the browser, and suggest a commit message. If the session was started
   from an issue, end the commit message with "Fixes #<issue number>".
 
 Do not change any other file. Show me the file when you are done.
+Then commit it with the message "Add Copilot team rules" and remind me to click Create PR,
+so that the team can merge it before anybody starts the next prompt.
 ```
 
 ---
@@ -106,12 +133,23 @@ Acceptance criteria:
 - Given I am registered, when I log in with a wrong password, then I see an error message
   and stay logged out.
 - Given I am logged in, when I click Logout, then I am logged out and see Login and Register again.
+- Given the demo data is loaded, when I log in with a demo account from Data/DbSeeder.cs and the
+  password Demo!2026, then I am logged in as that demo user.
 
 The project already uses ASP.NET Core Identity with the default UI (Areas/Identity,
 Views/Shared/_LoginPartial.cshtml, Program.cs). First check which criteria are already met
 and explain how you checked. Then make only the smallest changes for the missing ones.
 Do not scaffold the Identity pages and do not change the database model.
-Also tell me the two demo accounts from Data/DbSeeder.cs that we can use for testing.
+
+Demo accounts: if Data/DbSeeder.cs creates the demo users without a password, nobody can log in
+with them. Give every demo user the password "Demo!2026" (demo data only), so we can log in as
+them for testing. The seeder only runs when the database is empty, and the users may already exist
+in our databases: make the user creation idempotent – if a demo user exists but has no password,
+add the password. Do not change anything else in the seeder.
+
+Show me a plan first. After the change, run dotnet build, commit, and remind me to click Create PR.
+Tell me the demo accounts and how to test the login with one of them.
+If no file had to change, say so clearly – then there is nothing to merge.
 ```
 
 ---
@@ -189,6 +227,8 @@ Turn it into the foundation of our app SkillPledge. Show me a plan first and wai
    (Marketing, Business plan, Graphic design, UX design, Web development, Mobile development,
    Data analysis, Financial planning, Legal advice, Social media, Photography & video,
    Copywriting), 2 demo users and 4 realistic projects from different study fields with 2 pledges.
+   Every demo user gets the password "Demo!2026" (demo data only), so we can log in as them.
+   Make the user creation idempotent: if a demo user exists but has no password, add the password.
    Call it from Program.cs only in Development. Set RequireConfirmedAccount = false.
 5. ProjectsController with Index (cards, newest first) and Details, a partial _StatusBadge,
    and a "Projects" link in the menu.
