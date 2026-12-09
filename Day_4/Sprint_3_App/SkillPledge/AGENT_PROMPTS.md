@@ -7,10 +7,15 @@ Prompts for the **GitHub Copilot app (AI coding agent)** in **Coding Sprint 3** 
 > 2. **+ New session**, mode **Interactive**, paste **one** prompt, press Enter. **One session = one user story** – the agent works on its own branch.
 > 3. Better still: start the session **from the issue** on your board, then paste the prompt. The agent then knows the issue number for `Fixes #…`.
 > 4. The agent shows a plan first and waits for your OK. Read it. Say *"OK, go on"* or tell it what to change.
-> 5. When it is done: read the diff, **build and run in Visual Studio**, check every acceptance criterion in the browser, then **Create PR** → a teammate reviews → merge.
-> 6. Keep tasks small – agent work uses your monthly Copilot credits. Shared lab computer: sign out of the app at the end of the day.
+> 5. When it is done: read the diff, **build and run in Visual Studio**, check every acceptance criterion in the browser, then **Create PR** → a teammate reviews → the team lead clicks **Merge**.
+> 6. **After every merge, everyone pulls the default branch** (GitHub Desktop: *Current branch: master* → **Fetch origin / Pull origin**; Visual Studio: *Git → Pull*). Only then start the next prompt that depends on it.
+> 7. Keep tasks small – agent work uses your monthly Copilot credits. Shared lab computer: sign out of the app at the end of the day.
 >
 > These prompts **build** the app. To **understand** code, use `PROMPTS_READY.md` and `PROMPTS.md`.
+
+> ⚠️ **Push is not the same as "in the repository".** The agent always works on its **own branch** (for example `kevin-hummel-…-implement-us1`). Its commits reach the default branch **only when the pull request is merged**. On GitHub → *Branches*: a branch with **Ahead > 0 and no pull request** is work the team cannot see – open a PR for it or delete it on purpose. The team lead checks this page at every sync point.
+> 
+> **main or master?** These prompts say `main`. If your repository's default branch is called `master` (the Visual Studio template creates `master`), read every `main` as `master` – it is the same thing.
 
 > **Before you start:** your team has `.github/copilot-instructions.md` from Sprint 1 (prompt 0 in Sprint 1's AGENT_PROMPTS.md). If not, run that prompt first.
 > **Must and Should first.** If US2, US4, US5 or US6 do not work on main yet, finish them with the prompts from Sprint 2 – no new features before that.
