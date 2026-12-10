@@ -157,8 +157,8 @@ All slides are in PDF. Each day has its own folder in this repository.
 | Day 2 · Tue 8 Dec | Workshop: Git | Tomislav Jakopec, PhD | [📄 PDF](Day_2/02_S1_BIP%20Crowdfunding%20Lab%20–%20Git.pdf) |
 | Day 2 · Tue 8 Dec | Workshop: Coding Sprint 1 | Tomislav Jakopec, PhD | [📄 PDF](Day_2/02_S1_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Workshop%20Coding%20Sprint%201.pdf) |
 | Day 2 · Tue 8 Dec | Workshop: Coding Sprint 2 | Saša Mitrović, PhD | [📄 PDF](Day_2/02_S2_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Workshop%20Coding%20Sprint%202.pdf) |
-| Day 3 · Wed 9 Dec | Lecture 3: Business application wireframing – creating a skeletal blueprint of the app’s screens, buttons and user flows | Anamarija Delić, PhD | ⏳ TBA |
-| Day 3 · Wed 9 Dec | Lecture 4: Crowdfunding marketing campaigns | Karla Bilandžić-Tanasić | ⏳ TBA |
+| Day 3 · Wed 9 Dec | Lecture 3: Business application wireframing – creating a skeletal blueprint of the app’s screens, buttons and user flows | Anamarija Delić, PhD | [📄 PDF](Day_3/02_1_AD_Business%20application%20wireframing%20-%20creating%20a%20skeletal%20blueprint%20of%20app's%20screens%2C%20buttons%20and%20user%20flows.pdf) |
+| Day 3 · Wed 9 Dec | Lecture 4: Crowdfunding marketing campaigns | Karla Bilandžić-Tanasić | [📄 PDF](Day_3/02_2_KBT_Crowdfunding%20marketing%20campaigns.pdf) |
 | Day 4 · Thu 10 Dec | Workshop: Coding Sprint 3 | Saša Mitrović, PhD | [📄 PDF](Day_4/04_S3_BIP%20Crowdfunding%20Lab%20%E2%80%93%20Workshop%20Coding%20Sprint%203.pdf) |
 
 📁 Folders: [Day_1](Day_1) · [Day_2](Day_2) · [Day_3](Day_3) · [Day_4](Day_4)
